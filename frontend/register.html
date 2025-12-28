@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Register | MacroMunch</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <main class="auth container">
+      <h1>Create Account</h1>
+      <form id="registerForm" class="card form-card">
+        <div id="registerError" class="error" style="display: none;"></div>
+        <label>Name
+          <input type="text" name="name" required />
+        </label>
+        <label>Email
+          <input type="email" name="email" required />
+        </label>
+        <label>Password
+          <input type="password" name="password" minlength="6" required />
+        </label>
+        
+        <div id="adminSection" style="margin-top: 20px; padding-top: 20px; border-top: 1px solid #ddd;">
+          <label style="display: flex; align-items: center;">
+            <input type="checkbox" name="isAdmin" id="isAdmin" />
+            <span style="margin-left: 8px;">Create as Admin Account</span>
+          </label>
+          <label id="secretCodeLabel" style="display: none; margin-top: 12px;">
+            Admin Secret Code
+            <input type="password" name="secretCode" id="secretCode" />
+          </label>
+          <small id="adminNote" style="display: none; color: #666; margin-top: 8px;">
+            Enter the secret code to create an admin account
+          </small>
+        </div>
+        
+        <button class="btn" type="submit">Register</button>
+      </form>
+      <p>Already have an account? <a href="/MacroMunch/frontend/login.html">Login</a></p>
+    </main>
+    <script src="./js/auth.js"></script>
+  </body>
+  </html>
+
+
